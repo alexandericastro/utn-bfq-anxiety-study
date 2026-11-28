@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Big Five Personality Traits, Social Desirability Bias, and Anxiety Symptomatology in Native Online Higher Education Students (UTN Ecuador, N = 277)"
+message: "If you use this dataset, replication code, or psychometric findings in your research, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: "Imbaquingo Castro"
+    given-names: "Jaime Alexander"
+    alias: "Alexander Imbaquingo"
+    affiliation: "Universidad Técnica del Norte (UTN) / FLACSO Ecuador"
+    email: "alex.imba95@gmail.com"
+    website: "https://alexandericastro.github.io/"
+repository-code: "https://github.com/alexandericastro/utn-bfq-anxiety-study"
+url: "https://github.com/alexandericastro/utn-bfq-anxiety-study"
+abstract: "Open-science psychometric replication suite and anonymized dataset (N = 277) examining Big Five personality dimensions (132-item BFQ), social desirability bias (Lie scale), hierarchical multiple regression, bootstrap mediation, and qualitative anxiety triggers among native online psychology undergraduates in Ecuador."
+keywords:
+  - Big Five Questionnaire
+  - BFQ
+  - anxiety symptomatology
+  - online higher education
+  - social desirability bias
+  - psychometrics
+  - bootstrap mediation
+  - Ecuador
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-11-27"
