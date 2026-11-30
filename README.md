@@ -45,7 +45,6 @@ utn-bfq-anxiety-study/
 │   ├── Fig3_Perfiles_Latentes_BigFive.png / .pdf
 │   └── Fig4_Sesgo_Deseabilidad_Social_Ansiedad.png / .pdf
 └── scripts/
-    ├── deep_bfq_analysis.py             # BFQ 132-item scoring, OLS, K-Means, anonymization
     ├── advanced_criteria_utn.py         # Bootstrap mediation (5,000), Omega, VIF, KMO, facets
     └── generate_figures_utn.py          # 300 DPI publication figure generator
 ```
