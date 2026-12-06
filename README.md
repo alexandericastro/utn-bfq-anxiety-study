@@ -1,12 +1,14 @@
 # Big Five Personality Traits, Social Desirability Bias, and Anxiety Symptomatology in Native Online Higher Education Students (UTN Ecuador, $N = 277$)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24615509.svg)](https://doi.org/10.5281/zenodo.24615509)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24615508.svg)](https://doi.org/10.5281/zenodo.24615508)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Open Science](https://img.shields.io/badge/Open_Science-Reproducible_Suite-2E7D6B.svg)]()
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB.svg)]()
 
-**Author:** Jaime Alexander Imbaquingo Castro (**Alexander Imbaquingo**)  
+**Author:** Jaime Alexander Imbaquingo Castro (**Alexander Imbaquingo**) · **ORCID:** [0009-0001-3526-946X](https://orcid.org/0009-0001-3526-946X)  
 **Affiliation:** Universidad Técnica del Norte (UTN) / FLACSO Ecuador  
+**Verified Web Data Portal (ES / PT-BR / EN):** [alexandericastro.github.io/tesis-utn-personalidad-ansiedad/](https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/)  
+**Primary 2022 UTN Thesis (Hamilton Anxiety + BFQ):** [Repositorio Digital UTN (`handle/123456789/12800`)](http://repositorio.utn.edu.ec/handle/123456789/12800)  
 **Portfolio:** [alexandericastro.github.io](https://alexandericastro.github.io/)
 
 ---
@@ -59,6 +61,9 @@ All institutional emails, names, and raw timestamps were permanently stripped pr
 
 ## How to Cite
 
-Use GitHub's **"Cite this repository"** button on the right sidebar, or cite in APA 7th format:
+Use GitHub's **"Cite this repository"** button on the right sidebar, or copy APA 7th / ABNT / BibTeX / RIS directly from the [Verified Web Data Portal](https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/#citar):
 
-> Imbaquingo Castro, J. A. (2026). *Rasgos de Personalidad (Big Five), Mediación de la Edad, Sesgo de Deseabilidad Social y Sintomatología Ansiosa en Estudiantes Nativos de Educación Superior en Línea: Un Estudio Empírico Mixto (N = 277)*. Open Science Replication Suite. https://github.com/alexandericastro/utn-bfq-anxiety-study
+- **2026 Open-Science Reanalysis & Open Dataset (Facets, Bootstrap Mediation, Lie Scale & CSV):**
+  > Imbaquingo Castro, J. A. (2026). *Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)* [Preprint and open dataset]. Zenodo. https://doi.org/10.5281/zenodo.24615508
+- **2022 Primary UTN Undergraduate Thesis (Hamilton Anxiety Prevalence & BFQ Correlations):**
+  > Imbaquingo Castro, J. A. (2022). *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte* [Undergraduate thesis, Universidad Técnica del Norte]. Repositorio Digital UTN. http://repositorio.utn.edu.ec/handle/123456789/12800

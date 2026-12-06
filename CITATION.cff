@@ -11,7 +11,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-3526-946X"
     website: "https://alexandericastro.github.io/"
 repository-code: "https://github.com/alexandericastro/utn-bfq-anxiety-study"
-url: "https://github.com/alexandericastro/utn-bfq-anxiety-study"
+url: "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/"
 abstract: "Open-science psychometric replication suite and anonymized dataset (N = 277) examining Big Five personality dimensions (132-item BFQ), social desirability bias (Lie scale), hierarchical multiple regression, bootstrap mediation, and qualitative anxiety triggers among native online psychology undergraduates in Ecuador."
 keywords:
   - Big Five Questionnaire
@@ -23,6 +23,6 @@ keywords:
   - bootstrap mediation
   - Ecuador
 license: CC-BY-4.0
-doi: "10.5281/zenodo.24615509"
-version: "1.0.0"
+doi: "10.5281/zenodo.24615508"
+version: "2.0.0"
 date-released: "2026-11-27"
