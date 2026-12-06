@@ -26,3 +26,16 @@ license: CC-BY-4.0
 doi: "10.5281/zenodo.24615508"
 version: "2.0.0"
 date-released: "2026-11-27"
+references:
+  - type: thesis
+    title: "Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte"
+    authors:
+      - family-names: "Imbaquingo Castro"
+        given-names: "Jaime Alexander"
+        orcid: "https://orcid.org/0009-0001-3526-946X"
+    institution:
+      name: "Universidad Técnica del Norte"
+      city: "Ibarra"
+      country: "EC"
+    year: 2022
+    url: "https://repositorio.utn.edu.ec/handle/123456789/12800"

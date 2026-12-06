@@ -8,7 +8,7 @@
 **Author:** Jaime Alexander Imbaquingo Castro (**Alexander Imbaquingo**) · **ORCID:** [0009-0001-3526-946X](https://orcid.org/0009-0001-3526-946X)  
 **Affiliation:** Universidad Técnica del Norte (UTN) / FLACSO Ecuador  
 **Verified Web Data Portal (ES / PT-BR / EN):** [alexandericastro.github.io/tesis-utn-personalidad-ansiedad/](https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/)  
-**Primary 2022 UTN Thesis (Hamilton Anxiety + BFQ):** [Repositorio Digital UTN (`handle/123456789/12800`)](http://repositorio.utn.edu.ec/handle/123456789/12800)  
+**Primary 2022 UTN Thesis (Hamilton Anxiety + BFQ):** [Repositorio Digital UTN (`handle/123456789/12800`)](https://repositorio.utn.edu.ec/handle/123456789/12800)  
 **Portfolio:** [alexandericastro.github.io](https://alexandericastro.github.io/)
 
 ---
@@ -66,4 +66,4 @@ Use GitHub's **"Cite this repository"** button on the right sidebar, or copy APA
 - **2026 Open-Science Reanalysis & Open Dataset (Facets, Bootstrap Mediation, Lie Scale & CSV):**
   > Imbaquingo Castro, J. A. (2026). *Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)* [Preprint and open dataset]. Zenodo. https://doi.org/10.5281/zenodo.24615508
 - **2022 Primary UTN Undergraduate Thesis (Hamilton Anxiety Prevalence & BFQ Correlations):**
-  > Imbaquingo Castro, J. A. (2022). *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte* [Undergraduate thesis, Universidad Técnica del Norte]. Repositorio Digital UTN. http://repositorio.utn.edu.ec/handle/123456789/12800
+  > Imbaquingo Castro, J. A. (2022). *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte* [Undergraduate thesis, Universidad Técnica del Norte]. Repositorio Digital UTN. https://repositorio.utn.edu.ec/handle/123456789/12800
